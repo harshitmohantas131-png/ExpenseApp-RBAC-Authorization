@@ -114,3 +114,5 @@ All 8 verification scenarios have been run and recorded:
 | Manager tries to change a user's role | `manager` | `403` | `403` | `06-manager-role.png` |
 | Admin deletes an expense | `admin` | `200` | `200` | `07-admin-delete.png` |
 | Admin changes a user's role | `admin` | `200` | `200` | `08-admin-role.png` |
+
+// Created by Harshit Mohanta
